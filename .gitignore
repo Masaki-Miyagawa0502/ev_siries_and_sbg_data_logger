@@ -3,4 +3,4 @@ sbg_logger/config/
 sbg_logger/logs/
 sbg_logger/requirements.txt
 ros2_ws/
-starrtup.sh
+
